@@ -293,7 +293,7 @@ footer{text-align:center;padding:28px 0;color:var(--muted);font:10px Arial,sans-
   </div>
 </div></div></article>
 </section>
-<section class="final"><div class="small">À retenir</div><h2>Je compte les jours.</h2><p>Rendez-vous le 8 décembre 2026 à 18 h, heure de Paris.</p></section>
+<section class="final"><div class="small">À retenir</div><h2>Je compte les jours.</h2><p>Rendez-vous le 8 décembre 2026 à 08 h, heure de Paris.</p></section>
 <p class="note">Ce site est un cadeau personnel. Les codes de cette première version sont inscrits dans le code de la page : ils servent de petit jeu, pas de protection confidentielle. Remplace les textes, les codes et les dates avant de partager le lien.</p>
 <footer>Fait avec amour · 08.08.26</footer>
 </main>
@@ -301,7 +301,7 @@ footer{text-align:center;padding:28px 0;color:var(--muted);font:10px Arial,sans-
 function parisNow(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Paris'}))}
 function parseParis(s){return new Date(s+'Z')}
 function update(){
- const now=parisNow(), target=new Date('2026-12-08T18:00:00'), diff=target-now;
+ const now=parisNow(), target=new Date('2026-12-08T08:00:00'), diff=target-now;
  const el=document.getElementById('countdown');
  if(diff<=0){el.textContent='Le moment est arrivé.';return}
  const days=Math.floor(diff/86400000), hours=Math.floor(diff%86400000/3600000);
